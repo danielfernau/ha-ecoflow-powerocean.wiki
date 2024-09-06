@@ -81,5 +81,5 @@ Returns
 
 Use protocol, URL, and port from previous response with MQTTv5 client.
 
-ID needs to be in format `ANDROID_{random_uuid}_{userId}`, where `userId` can be found in response from first authentication step.
+ID needs to be in format `WEB_{random_uuid}_{userId}`, where `userId` can be found in response from first authentication step.
 
