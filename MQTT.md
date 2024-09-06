@@ -57,7 +57,7 @@ returns
 
 GET `https://api-e.ecoflow.com/iot-auth/app/certification`
 
-Authorization Bearer with token from previous response.
+Authorization type `Bearer` with token from previous response.
 
 Returns
 
