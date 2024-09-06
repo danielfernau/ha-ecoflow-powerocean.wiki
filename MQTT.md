@@ -29,7 +29,7 @@ returns
     "data": {
         "user": {
             "userId": "numericalUserId",
-            "account": 012345678987654321,
+            "account": 12345678987654321,
             "email": "user@example.com",
             "name": "username",
             "icon": "https://cdn-ecoflow-service-eu-prod.ecoflow.com/symlink/*************",
